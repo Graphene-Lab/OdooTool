@@ -1,6 +1,7 @@
 # OdooTool — notes for coding agents
 
-> Read this file first. This repo is one tool plugin of the AIOffice solution: it is compiled on
+> Read this file first. Respect [CONTRIBUTING.md](CONTRIBUTING.md): its rules apply to every change.
+> This repo is one tool plugin of the AIOffice solution: it is compiled on
 > its own and loaded by AgentBridge from `Tools/OdooTool/` at runtime.
 
 ## What this is
@@ -12,6 +13,7 @@ update, delete records, call model methods, read grouped aggregates.
 
 | If you touch… | Read first |
 |---|---|
+| any change | [CONTRIBUTING.md](CONTRIBUTING.md) — the rules developers must respect; the agent must follow them |
 | anything | [PLUGIN-GUARDRAILS](../AIOrchestrator/docs-dev/PLUGIN-GUARDRAILS.md) — the contract shared by the 12 plugins; the file lives in the sibling AIOrchestrator repo (private), reachable from the solution checkout |
 | **anything in `installer/`** | [INSTALLER-CONTRACT.md](INSTALLER-CONTRACT.md) — prescriptive, not a suggestion |
 | a tool method or its XML docs | [AGENT_TOOLS_GUIDE](../AIOrchestrator/API/AGENT_TOOLS_GUIDE.md) |
